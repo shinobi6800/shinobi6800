@@ -26,7 +26,8 @@ I work across web and mobile development, backend systems, and database design. 
 - Studying Information Technology at the University of Ghana.
 - Working on personal software projects.
 - Exploring systems programming and software architecture.
+- Paid Client Projects
+- Interning
 
 ### Connect
 
-- GitHub: You're already here.

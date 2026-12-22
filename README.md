@@ -2,7 +2,7 @@
 
 I'm an Information Technology student at the University of Ghana with an interest in software engineering, systems development, and building practical software solutions.
 
-I work across web and mobile development, backend systems, and database design. I enjoy understanding how things work under the hood and writing software that is maintainable, efficient, and useful.
+
 
 ### Technologies & Tools
 
